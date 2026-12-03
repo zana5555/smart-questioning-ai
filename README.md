@@ -1,39 +1,60 @@
-# smart-questioning-ai
-An AI system that learns to ask better questions through information gain and machine learning
+# Smart Questioning – Python Guessing Game
+
 ## Project Overview
 
-Smart Questioning AI is an experimental
-machine learning project designed to learn
-how to ask informative questions.
+Smart Questioning is a Python command-line game that attempts to guess an animal or object by asking the user a series of questions.
 
-The system aims to identify unknown objects
-by selecting questions that reduce uncertainty.
+The project was developed to practise Python programming, algorithm design, logical thinking, and debugging.
 
-## Main Learning Objectives
+## How It Works
 
-- Information Theory
-- Entropy and Information Gain
-- Decision Trees
-- Machine Learning
-- Neural Networks
-- Learning from Experience
+1. The user thinks of an animal or object.
+2. The program loads the relevant data from an Excel knowledge base.
+3. It asks questions about the item's characteristics.
+4. Based on the user's answers, it eliminates incompatible candidates.
+5. The process continues until one candidate remains or no further useful questions are available.
+6. If one candidate remains, the program presents its guess and asks for confirmation.
 
-## Development Roadmap
+The program supports yes/no questions and multiple-choice questions for numerical or text-based characteristics.
 
-1. Build the basic Python game.
-2. Implement Information Gain.
-3. Train the first Machine Learning model.
-4. Evaluate learning performance.
-5. Explore Neural Networks.
+## Algorithm Flowchart
 
-## Technology Stack
+![Python Object Guessing Flowchart](Python%20Object%20Guessing%20Flowchart.png)
+
+## Technologies Used
 
 - Python
-- NumPy
-- Pandas
-- Scikit-learn
-- PyTorch (planned)
+- pandas
+- Microsoft Excel
+- Visual Studio Code
+- Git and GitHub
 
-## Project Status
+## Project Files
 
-Early development.
+- **game.py** — Main Python game
+- **SmartQuestioning_KnowledgeBase.xlsx** — Excel database containing animals, objects, and their characteristics
+- **Python Object Guessing Flowchart.png** — Visual representation of the algorithm
+
+## How to Run
+
+Install the required Python libraries:
+
+`python -m pip install pandas openpyxl`
+
+Run the program:
+
+`python game.py`
+
+Keep the Excel file in the same folder as the Python script.
+
+## Current Limitations
+
+This is an educational, rule-based project. It does not currently use machine learning or automatically learn from previous games.
+
+Questions are selected in the order of the Excel columns, rather than through an optimized question-selection algorithm.
+
+Future improvements could include more efficient question selection, learning from user feedback, and a graphical interface.
+
+## Learning Objectives
+
+This project demonstrates practical experience with Python loops, conditions, user input, pandas DataFrames, Excel data processing, candidate filtering, algorithm planning, and debugging.
